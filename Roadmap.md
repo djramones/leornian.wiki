@@ -17,3 +17,4 @@ These are some of the planned features and changes for Leornian.
 **Moderation**
 
 - Report statuses (e.g. "Open", "Closed")
+- Implementation of moderation actions in the custom views (instead of relying on the Django admin)
